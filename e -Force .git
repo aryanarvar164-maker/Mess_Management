@@ -1,0 +1,248 @@
+[33mcommit fc143107aadac30a09b40060b9cda549548dc113[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: aryanarvar164-maker <aryanarvar164@gmail.com>
+Date:   Mon Mar 23 13:58:37 2026 +0530
+
+    after resolve essue
+
+[33mcommit 75ae2f70826a279d5b05e888c92f7d538a73f9ee[m[33m ([m[1;31mupstream/main[m[33m, [m[1;31mupstream/HEAD[m[33m)[m
+Author: Rishav kumar Garg <115372595+the-rishav01580@users.noreply.github.com>
+Date:   Sat Jan 17 22:23:44 2026 +0530
+
+    Delete .env.local
+
+[33mcommit 25f7e52f3b49e7852046bbd353e29c972f1f3e04[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Thu Oct 16 01:20:10 2025 +0530
+
+    ui fixed
+
+[33mcommit 76c8dcbdb436bfb5085fc145cf1510558cc3e20c[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Wed Oct 15 02:58:00 2025 +0530
+
+    Add PWA support
+
+[33mcommit 2286e83639a5830cf213a703c8acfe4b84926f5c[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Wed Oct 15 02:39:58 2025 +0530
+
+    Fix Vite build configuratio APK
+
+[33mcommit f7b2fdc1ba1001738c223c9f3819cc26695b6fce[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Wed Oct 15 02:17:47 2025 +0530
+
+    Fix Vite build configuration again
+
+[33mcommit 3ef33f458295159c370e1332e4e7ead7c12c7d71[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Wed Oct 15 02:11:55 2025 +0530
+
+    Fix Vite build configuration
+
+[33mcommit 30a6618360744a670c340613566e928dfdda00e1[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Wed Oct 15 01:53:57 2025 +0530
+
+    Fix Vite build configuration
+
+[33mcommit 023328a4ce72a7b2bfdc43ef65279fb09c62021e[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Wed Oct 15 01:28:56 2025 +0530
+
+    Deploy setup
+
+[33mcommit 922b5acbe84294692253f522c3d8b789781ff1f9[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Wed Oct 15 01:06:45 2025 +0530
+
+    15oct
+
+[33mcommit 4b39c8056c7de4de4c264817e0d07bcd07574051[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Wed Oct 15 01:03:12 2025 +0530
+
+    first commit
+
+[33mcommit 3f47ae394f1d6a199316bb25e9f7189b91dd15d1[m
+Merge: b10c022 4dd544b
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Tue Oct 14 23:30:17 2025 +0530
+
+    up
+
+[33mcommit b10c02280043f5cfe02e90a6e5e76d1aab1687c5[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Tue Oct 14 20:29:57 2025 +0530
+
+    update14oct
+
+[33mcommit 4dd544b29b6744e080397fda1dee78d63e5d57dc[m
+Author: the-rishav01580 <115372595+the-rishav01580@users.noreply.github.com>
+Date:   Thu Oct 9 14:55:04 2025 +0530
+
+    Update validation.ts
+
+[33mcommit 04056e5b524f403b279208c3cb937c3656b98a59[m
+Author: the-rishav01580 <115372595+the-rishav01580@users.noreply.github.com>
+Date:   Thu Oct 9 14:53:52 2025 +0530
+
+    Update Registration.tsx
+
+[33mcommit 837edf66c65b07f06c82e6a16b689835d1362465[m
+Author: the-rishav01580 <115372595+the-rishav01580@users.noreply.github.com>
+Date:   Thu Oct 9 14:52:42 2025 +0530
+
+    Update Auth.tsx
+
+[33mcommit c1bcf071bb07500bf991ffd22f78eb27322589b0[m
+Author: the-rishav01580 <115372595+the-rishav01580@users.noreply.github.com>
+Date:   Thu Oct 9 14:51:06 2025 +0530
+
+    Update FeesDue.tsx
+
+[33mcommit 7a78a6978281e05f730772405007f2a3e25e6053[m
+Author: the-rishav01580 <115372595+the-rishav01580@users.noreply.github.com>
+Date:   Thu Oct 9 14:49:43 2025 +0530
+
+    Update Profiles.tsx
+
+[33mcommit 3d6e6df844deb69c9e274d7ff1edc18590f35aab[m
+Author: the-rishav01580 <115372595+the-rishav01580@users.noreply.github.com>
+Date:   Thu Oct 9 14:48:50 2025 +0530
+
+    Update StudentProfile.tsx
+
+[33mcommit 9bff9d67797b6309c48103cb7623913856195ff9[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Thu Oct 9 14:43:19 2025 +0530
+
+    trg1
+
+[33mcommit 70ac4714550ae9699a50ee137c6598214e90e14d[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Thu Oct 9 14:22:28 2025 +0530
+
+    trg
+
+[33mcommit 3236b0abf421c53ae16de08de353c49052469a56[m
+Author: the-rishav01580 <115372595+the-rishav01580@users.noreply.github.com>
+Date:   Thu Oct 9 00:24:17 2025 +0530
+
+    Create vercel.json
+
+[33mcommit 539b4e417f85234475f1bc0521a14f6f268e1495[m
+Author: the-rishav01580 <115372595+the-rishav01580@users.noreply.github.com>
+Date:   Wed Oct 8 00:42:44 2025 +0530
+
+    Update Auth.tsx
+
+[33mcommit c7931fc208beb030280a281510e7bc396a028e40[m
+Author: the-rishav01580 <115372595+the-rishav01580@users.noreply.github.com>
+Date:   Wed Oct 8 00:34:09 2025 +0530
+
+    Add files via upload
+
+[33mcommit 273c8197e2200031ddd9db76ac841f121a208522[m
+Author: the-rishav01580 <115372595+the-rishav01580@users.noreply.github.com>
+Date:   Wed Oct 8 00:13:57 2025 +0530
+
+    Update README.md
+
+[33mcommit 3aa5607e40b6aff3f09cb0a6562354ac470abe37[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Tue Oct 7 17:44:09 2025 +0530
+
+    first commit
+
+[33mcommit a7d9e42a1dc836cec97b44982de35c50a4667542[m
+Author: the-rishav01580 <rishavgarg01580@gmail.com>
+Date:   Sat Oct 4 00:56:54 2025 +0530
+
+    first commit
+
+[33mcommit 430a83cd2a5eac2996beb4cc607eed0211bef218[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Wed Sep 24 16:19:05 2025 +0000
+
+    Approve previous changes
+
+[33mcommit 2919dcb55664d7375600e5eabc74b04e9e3adbfa[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Wed Sep 24 16:07:38 2025 +0000
+
+    Fix: Resolve null useEffect error
+
+[33mcommit 1f371cb87da9ad759d549aa80dd9918e0f607462[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Wed Sep 24 16:05:55 2025 +0000
+
+    Fix TS1128 in StudentProfileModal
+
+[33mcommit 9073ad5e558b7abaaff53b464201e30a3a3994d8[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Sep 23 19:47:05 2025 +0000
+
+    Fix security vulnerabilities
+
+[33mcommit 95e15a76643b19c3768c1a8db1b91c35430b3a35[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Tue Sep 23 19:40:49 2025 +0000
+
+    Implement Supabase authentication
+
+[33mcommit 2a44348be868f11c5d97457508fffe2f5e7c098a[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Sun Sep 21 20:49:18 2025 +0000
+
+    Fix registration form data storage
+
+[33mcommit 074ec39118ff2bf8931a081327ec2b80dcf68e9e[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Sun Sep 21 20:45:50 2025 +0000
+
+    Set up Supabase integration
+
+[33mcommit f44d4cdc6961de6d040b7d26316e7ff61e6bf9f2[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Sun Sep 21 20:41:35 2025 +0000
+
+    Connect to Supabase project
+
+[33mcommit 1d16a96c327d9caeaad9dcd544e303b2e2d1dfbd[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Sun Sep 21 20:30:37 2025 +0000
+
+    Refactor: Improve UI and mobile responsiveness
+
+[33mcommit 0f7300c19c9b76b993d62ffb6818c34ba1bfb315[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Sat Sep 20 05:58:19 2025 +0000
+
+    Fix student profile edit and due date calculation
+
+[33mcommit 9a5685ec986a7551d52b81aa6af0b5a88e85913f[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Sat Sep 20 05:06:22 2025 +0000
+
+    Fix: students is not defined
+
+[33mcommit d20982f42ee670683c03263a0d44d379b00634e4[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Sat Sep 20 05:05:34 2025 +0000
+
+    Fix student profile view
+
+[33mcommit 6318e48674f34dfac233051e0b0459fc29ca1e48[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Sep 18 09:35:59 2025 +0000
+
+    Fix: Ensure Select.Item has a value
+
+[33mcommit d5ef8157297cb648dae054528f719da358fc7710[m
+Author: gpt-engineer-app[bot] <159125892+gpt-engineer-app[bot]@users.noreply.github.com>
+Date:   Thu Sep 18 09:32:02 2025 +0000
+
+    Add Mess Manager Web Application
+
+[33mcommit 
